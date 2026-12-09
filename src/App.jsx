@@ -10,7 +10,7 @@ const PLAN = [
   ['Monthly challenge', 'Every month Ideogram sets a design challenge. Designers send in their work, and the best pieces get shared on Ideogram’s channels and win Ideogram credits.'],
   ['UGC', 'A simple format any creator can repeat: one design, then three quick changes made in Ideogram.'],
   ['Figma and Illustrator tips', 'Short videos showing how to use Ideogram inside the tools designers already use.'],
-  ['Launch-day kits', 'Slides, examples and posts ready the same day a new model comes out.'],
+  ['Launch-day kits', 'When a new model drops, the team, partners and paid creators all post at once with ready-made examples, and Ideogram reposts them so the launch fills everyone’s feed.'],
   ['Product feedback', 'Notes from real projects on where editing works well and where it slips.']
 ];
 
