@@ -9,7 +9,7 @@ on:
       job:
         description: 'What to generate'
         type: choice
-        options: [campaign, mascot]
+        options: [campaign, mascot, fixes]
         default: campaign
       shop:
         description: 'Shop id to generate (leave empty for all shops)'
@@ -52,6 +52,7 @@ jobs:
           JOB: ${{ inputs.job }}
         run: |
           if [ "$JOB" = "mascot" ]; then node studio/mascot.mjs; exit 0; fi
+          if [ "$JOB" = "fixes" ]; then node studio/fix.mjs; exit 0; fi
           ARGS=(--quality "$QUALITY")
           if [ -n "$SHOP" ]; then ARGS+=(--only "$SHOP"); fi
           if [ "$DRY_RUN" = "true" ]; then ARGS+=(--dry-run); fi
