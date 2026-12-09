@@ -92,6 +92,22 @@ export function createClient({ apiKey, model = 'ideogram-4-5', retries = 3 }) {
       return firstImage(json);
     },
 
+    /**
+     * New scene with the same character (Ideogram 3.0 character reference).
+     * Uses the documented v1 endpoint, which takes one character reference image.
+     */
+    async withCharacter({ prompt, reference, aspectRatio = '1x1' }) {
+      const form = new FormData();
+      form.append('prompt', prompt);
+      form.append('aspect_ratio', aspectRatio);
+      form.append('magic_prompt', 'OFF');
+      form.append('rendering_speed', 'DEFAULT');
+      form.append('style_type', 'AUTO');
+      fileField(form, 'character_reference_images', reference);
+      const json = await call('/v1/ideogram-v3/generate', form);
+      return firstImage(json);
+    },
+
     /** Re-frame an existing design to a new exact size (generate with a source image). */
     async reframe({ image, size, instruction, quality = 'medium' }) {
       const form = new FormData();

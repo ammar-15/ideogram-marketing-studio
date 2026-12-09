@@ -1,0 +1,26 @@
+{
+  "name": "Sepia",
+  "seed": 7781,
+  "character": "a small, round, soft lilac cuttlefish mascot named Sepia with big glossy black eyes, rosy pink cheeks, a gentle closed-mouth smile and eight short curly tentacles, one tentacle holding a calligraphy brush tipped with dark brown sepia ink",
+  "sheet": {
+    "size": "2048x2048",
+    "prompt": "Character design sheet for a friendly cartoon mascot: CHARACTER. Three poses side by side on a plain warm off-white background: front view waving, side view, and a happy jump. Clean flat vector illustration, soft shading, thick rounded dark outlines, cheerful and simple. Small neat lettering centred at the bottom reads \"SEPIA\"."
+  },
+  "memes": [
+    {
+      "id": "one-word",
+      "label": "Revision round",
+      "prompt": "A square meme illustration in clean flat vector style. CHARACTER sits slumped at a cluttered drafting table covered in crumpled paper, looking exhausted. Bold white block capitals with a black outline at the top read \"CLIENT: CAN WE CHANGE ONE WORD?\" and at the bottom read \"ME, REDRAWING THE WHOLE POSTER\"."
+    },
+    {
+      "id": "spelling",
+      "label": "Spelling",
+      "prompt": "A square meme illustration in clean flat vector style. On the left, a clunky grey robot holds a sign that reads \"GARND OPNEING\". On the right, CHARACTER proudly holds a neat sign that reads \"GRAND OPENING\". Bold white block capitals with a black outline at the top read \"OTHER AI vs SEPIA\"."
+    },
+    {
+      "id": "new-look",
+      "label": "One edit later",
+      "prompt": "A square meme illustration in clean flat vector style. CHARACTER strikes a confident pose, its body pattern changed to bold yellow and black stripes like a cuttlefish changing colour, with the same face, eyes and smile. Bold white block capitals with a black outline at the top read \"ONE EDIT LATER\" and at the bottom read \"SAME ME, NEW LOOK\"."
+    }
+  ]
+}

@@ -6,6 +6,11 @@ name: Generate campaign assets
 on:
   workflow_dispatch:
     inputs:
+      job:
+        description: 'What to generate'
+        type: choice
+        options: [campaign, mascot]
+        default: campaign
       shop:
         description: 'Shop id to generate (leave empty for all shops)'
         required: false
@@ -44,7 +49,9 @@ jobs:
           SHOP: ${{ inputs.shop }}
           QUALITY: ${{ inputs.quality }}
           DRY_RUN: ${{ inputs.dry_run }}
+          JOB: ${{ inputs.job }}
         run: |
+          if [ "$JOB" = "mascot" ]; then node studio/mascot.mjs; exit 0; fi
           ARGS=(--quality "$QUALITY")
           if [ -n "$SHOP" ]; then ARGS+=(--only "$SHOP"); fi
           if [ "$DRY_RUN" = "true" ]; then ARGS+=(--dry-run); fi

@@ -9,7 +9,8 @@
     "build": "vite build",
     "preview": "vite preview",
     "studio": "node studio/run.mjs",
-    "studio:quote": "node studio/run.mjs --dry-run"
+    "studio:quote": "node studio/run.mjs --dry-run",
+    "mascot": "node studio/mascot.mjs"
   },
   "dependencies": {
     "react": "^19.0.0",
