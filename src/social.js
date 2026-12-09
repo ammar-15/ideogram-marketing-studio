@@ -5,7 +5,7 @@ export const posts = [
     text:
       'Most small cafés change their menu every week. Most of them don’t have a designer.\n\n' +
       'So we took one menu board and asked Ideogram 4.5 for three changes: a new price, a new special, a French version. Each edit touched only what we asked for.\n\n' +
-      'Same board, a whole season of changes.',
+      'Here's the board after each one.',
     visual: '4-frame strip of the Little Kettle board, one frame per edit'
   },
   {
@@ -19,7 +19,7 @@ export const posts = [
   {
     channel: 'Instagram',
     text:
-      'Same board. Three edits. No redesign.\n\n' +
+      'One board, three edits:\n\n' +
       '1. Oat latte goes up 50¢\n2. Pumpkin spice is out, maple cardamom is in\n3. The whole board in French\n\n' +
       'Made with Ideogram 4.5, which only changes what you ask. Tell us what you’d change on your shop’s sign 👇',
     visual: 'Reel: the board with each change appearing in place, 2 seconds per edit'

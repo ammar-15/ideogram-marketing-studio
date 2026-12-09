@@ -27,7 +27,7 @@ Every post shows one design moving through real weekly changes. Before/after bea
 >
 > So we took one menu board and asked Ideogram 4.5 for three changes: a new price, a new special, a French version. Each edit touched only what we asked for.
 >
-> Same board, a whole season of changes.
+> Here's the board after each one.
 
 ### X: Rise & Rye thread
 
@@ -51,7 +51,7 @@ Every post shows one design moving through real weekly changes. Before/after bea
 
 ### Instagram
 
-> Same board. Three edits. No redesign.
+> One board, three edits:
 >
 > 1. Oat latte goes up 50¢
 > 2. Pumpkin spice is out, maple cardamom is in

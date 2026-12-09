@@ -31,91 +31,66 @@ export default function App() {
           <p className="campaign-name">{brief.campaign.name}</p>
           <h1>{brief.campaign.line}</h1>
           <p className="lede">
-            Independent shops change their menus, prices and specials every week. Most of them don’t
-            have a designer. Ideogram 4.5 edits only what you ask for, so one good design can last a
-            whole season.
+            Independent shops change their menus every week, and most of them don’t have a designer. Ideogram
+            4.5 edits just the part you ask for, so the rest of the design stays put.
           </p>
-          <p className="try-it">Try it on this board. Each button is one edit, and nothing else on the board moves.</p>
+          <p className="try-it">Try it on this board. Each button is one edit.</p>
         </div>
         <MenuBoard />
       </header>
 
       <main>
-        <section className="chains" aria-labelledby="chains-title">
-          <div className="section-head">
-            <h2 id="chains-title">One design, a season of edits</h2>
-            <p>
-              Three fictional shops. Each one starts with a single design, then gets the kind of changes
-              real shops make every week. Every step below is an edit on the step before it, not a new image.
-            </p>
+        <section className="thinking" aria-labelledby="thinking-title">
+          <h2 id="thinking-title">Where the idea came from</h2>
+          <div className="thinking-cols">
+            <div>
+              <h3>The problem</h3>
+              <p>
+                A café owner can get a good menu board out of any image model now. The trouble starts the
+                week after, when the oat latte goes up 50 cents. Regenerating redraws the whole board, and
+                the lettering they liked is gone.
+              </p>
+            </div>
+            <div>
+              <h3>What 4.5 is good at</h3>
+              <p>
+                Ideogram 4.5 edits only the part you point at. Everything else stays pixel for pixel, so one
+                design can take ten rounds of changes without drifting.
+              </p>
+            </div>
+            <div>
+              <h3>The campaign</h3>
+              <p>
+                Talk to the people who edit their signs most: cafés, bakeries, barbershops. Show one design
+                getting through a normal month, and make the one-line edit the hook.
+              </p>
+            </div>
           </div>
-
-          {brief.shops.map((shop) => (
-            <EditChain key={shop.id} shop={shop} generated={manifest?.shops?.[shop.id]} />
-          ))}
-
-          {!hasImages && (
-            <p className="empty-note">
-              The image slots fill in when the studio pipeline runs. Run <code>npm run studio</code> with an
-              Ideogram API key, or start the <em>Generate campaign assets</em> action on GitHub.
-            </p>
-          )}
         </section>
 
-        <section className="studio" aria-labelledby="studio-title">
-          <div className="section-head">
-            <h2 id="studio-title">How the studio works</h2>
-            <p>
-              The whole campaign comes from one brief file. A small Node script turns it into finished
-              assets through the Ideogram API, and a GitHub Action can run it without a laptop.
-            </p>
-          </div>
-          <ol className="steps">
-            <li>
-              <h3>Write the brief</h3>
+        {hasImages && (
+          <section className="chains" aria-labelledby="chains-title">
+            <div className="section-head">
+              <h2 id="chains-title">A month of changes, three shops</h2>
               <p>
-                Shops, prompts and edits live in <code>campaign/brief.json</code>. Every word that has to
-                appear in an image is in quotes, so the copy is reviewed before anything is generated.
+                Each image is an edit of the one before it, made with a single sentence. The shops are made up;
+                the changes are the kind real ones make every week.
               </p>
-            </li>
-            <li>
-              <h3>Price it first</h3>
-              <p>
-                <code>npm run studio:quote</code> sends a dry run, so Ideogram prices the job without
-                generating or billing anything.
-              </p>
-            </li>
-            <li>
-              <h3>Generate the first design</h3>
-              <p>One text-to-image call per shop, with a fixed seed so the result can be reproduced.</p>
-            </li>
-            <li>
-              <h3>Chain precise edits</h3>
-              <p>
-                Each edit goes to the precise-edit endpoint with the previous result as its source. Each
-                instruction names one change and ends with “Change nothing else.”
-              </p>
-            </li>
-            <li>
-              <h3>Reframe for each channel</h3>
-              <p>The final design is reshaped into story and feed sizes with the text kept as it is.</p>
-            </li>
-            <li>
-              <h3>Publish</h3>
-              <p>
-                Images are downloaded right away (Ideogram links expire), listed in a manifest, and this
-                page reads the manifest. Push to main and GitHub Pages redeploys.
-              </p>
-            </li>
-          </ol>
-        </section>
+            </div>
+            {brief.shops.map((shop) =>
+              manifest.shops[shop.id] ? (
+                <EditChain key={shop.id} shop={shop} generated={manifest.shops[shop.id]} />
+              ) : null
+            )}
+          </section>
+        )}
 
         <section className="social" aria-labelledby="social-title">
           <div className="section-head">
-            <h2 id="social-title">Ready to post</h2>
+            <h2 id="social-title">How I’d launch it</h2>
             <p>
-              Proposed launch posts for Ideogram’s own channels, written for shop owners rather than AI
-              people. The full pack and posting plan are in <code>campaign/social-pack.md</code>.
+              Posts for Ideogram’s own channels. They talk to shop owners, since they’re the ones with the
+              problem.
             </p>
           </div>
           <div className="posts">
@@ -129,23 +104,28 @@ export default function App() {
               </article>
             ))}
           </div>
+          <p className="community">
+            Launch week ends with a challenge on Discord: design a sign for any shop, real or made up, then post
+            it with three one-line edits. The best ones get reshared on Saturday.
+          </p>
         </section>
 
         <section className="about" aria-labelledby="about-title">
-          <h2 id="about-title">Why I made this</h2>
+          <h2 id="about-title">Made by Ammar Faruqui</h2>
           <p>
-            I’m Ammar, a developer in Toronto who also makes design and marketing work for small
-            businesses: hotel promos, restaurant menus and websites for specialty cafés. I built this as
-            part of my application for Ideogram’s Design Engineer, Brand &amp; Marketing role, to show the
-            kind of work I’d ship: a campaign idea, the assets, and the automation that produces them.
+            I’m based in Toronto, and most of my design work has been for small businesses. I’ve redone a hotel
+            restaurant’s menus, made a print ad for the St. John’s tourism guide, put together the sponsorship
+            decks that funded a student engineering team, and built websites for specialty cafés.
           </p>
           <p>
-            The code, prompts and copy are all in the repository.
+            Ideogram 4.5 reminded me of every menu I’ve had to redo because one price changed. So I made the
+            campaign I’d want to run there: find the people who have that problem every week and show them the
+            fix on their own sign. I made this for my application to the Design Engineer, Brand &amp; Marketing
+            role.
           </p>
           <ul className="links">
-            <li><a href="https://github.com/ammar-15/ideogram-marketing-studio">See the code on GitHub</a></li>
-            <li><a href="https://www.linkedin.com/in/ammarfaruqui">Find me on LinkedIn</a></li>
-            <li><a href="https://ammar-15.github.io">Visit my website</a></li>
+            <li><a href="https://www.linkedin.com/in/ammarfaruqui">LinkedIn</a></li>
+            <li><a href="https://ammar-15.github.io">My website</a></li>
           </ul>
         </section>
       </main>
@@ -155,7 +135,7 @@ export default function App() {
           Open for Business is an independent concept by Ammar Faruqui. It isn’t made by, affiliated with
           or endorsed by Ideogram. Shop names are fictional.
           {manifest?.generatedAt && (
-            <> Images generated with {manifest.model} on {new Date(manifest.generatedAt).toLocaleDateString('en-CA')}.</>
+            <> Images made with Ideogram 4.5.</>
           )}
         </p>
       </footer>
@@ -164,10 +144,7 @@ export default function App() {
 }
 
 function EditChain({ shop, generated }) {
-  const steps = generated?.steps ?? [
-    { label: 'First design', instruction: null },
-    ...shop.edits.map((e) => ({ label: e.label, instruction: e.instruction }))
-  ];
+  const steps = generated.steps;
   const portrait = shop.base.size === '1440x2880';
 
   return (
@@ -182,22 +159,14 @@ function EditChain({ shop, generated }) {
         {steps.map((step, i) => (
           <li key={i} className="chain-step">
             <figure>
-              {step.src ? (
-                <a href={`${BASE}${step.src}`} className="shot">
-                  <img src={`${BASE}${step.src}`} alt={`${shop.name}, ${step.label.toLowerCase()}`} loading="lazy" />
-                </a>
-              ) : (
-                <div className="shot shot-empty" aria-hidden="true">
-                  <span>{shop.piece}</span>
-                </div>
-              )}
+              <a href={`${BASE}${step.src}`} className="shot">
+                <img src={`${BASE}${step.src}`} alt={`${shop.name}, ${step.label.toLowerCase()}`} loading="lazy" />
+              </a>
               <figcaption>
                 <span className="step-label">{step.label}</span>
-                {i === 0 ? (
-                  <span className="step-instruction">Generated from the brief.</span>
-                ) : (
-                  <q className="step-instruction">{step.instruction}</q>
-                )}
+                <span className="step-instruction">
+                  {i === 0 ? 'The starting design.' : step.instruction.replace(/\s*Change nothing else\.?$/, '')}
+                </span>
               </figcaption>
             </figure>
           </li>
@@ -205,7 +174,7 @@ function EditChain({ shop, generated }) {
       </ol>
       {generated?.formats?.length > 0 && (
         <div className="formats">
-          <p>Reframed for social</p>
+          <p>Resized for social</p>
           <div className="format-row">
             {generated.formats.map((f) => (
               <a key={f.id} href={`${BASE}${f.src}`} className={`format format-${f.id}`}>
