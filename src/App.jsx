@@ -38,10 +38,10 @@ export default function App() {
 
       <header className="hero">
         <div className="hero-copy">
-          <h1>Change the copy, not the design.</h1>
+          <h1>“Can we just change the date?”</h1>
           <p className="lede">
-            Clients always want one more change. Ideogram’s precise edit changes the line they asked about
-            and leaves the rest of your design alone.
+            Every designer gets this message. In Ideogram, the answer is one sentence, and nothing else on the
+            poster moves.
           </p>
           <p className="audience">For social designers, brand designers and print-on-demand sellers.</p>
         </div>
@@ -49,6 +49,15 @@ export default function App() {
       </header>
 
       <main>
+        <section className="campaign" aria-labelledby="campaign-title">
+          <h2 id="campaign-title">The campaign</h2>
+          <p>
+            Designers send in the real requests their clients make every week: a new date, a new price, one
+            more logo. Each one gets fixed on camera in Ideogram with one sentence, and the rest of the design
+            stays exactly as it was.
+          </p>
+        </section>
+
         {mascot && (
           <section className="mascot" aria-labelledby="mascot-title">
             <div className="section-head">
@@ -66,7 +75,7 @@ export default function App() {
         )}
 
         <section className="plan" aria-labelledby="plan-title">
-          <h2 id="plan-title">How I’d run it</h2>
+          <h2 id="plan-title">How I’d run Ideogram’s social</h2>
           <dl>
             {PLAN.map(([title, text]) => (
               <div key={title}>

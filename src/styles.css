@@ -81,9 +81,10 @@ button {
 }
 
 .hero h1 {
-  font-size: clamp(3.5rem, 8.5vw, 7.5rem);
+  font-size: clamp(3.2rem, 6.5vw, 6rem);
   font-weight: 900;
-  max-width: 8ch;
+  max-width: 11ch;
+  text-indent: -0.4em;
 }
 
 .lede {
@@ -186,6 +187,13 @@ main h2 {
 .section-head p {
   margin: 0.75rem 0 2rem;
   max-width: var(--measure);
+}
+
+/* Campaign */
+.campaign p {
+  margin: 1rem 0 0;
+  max-width: var(--measure);
+  font-size: 1.25rem;
 }
 
 /* Mascot */
