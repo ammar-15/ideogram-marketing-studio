@@ -14,6 +14,7 @@ import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createClient, download } from './ideogram.mjs';
+import { toWeb } from './optimize.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const outDir = path.join(root, 'public', 'generated');
@@ -62,10 +63,14 @@ const manifest = existsSync(manifestPath)
   : { shops: {} };
 manifest.shops ??= {};
 
+// Saves the full-size original plus a compressed copy for the site.
 async function save(shopDir, name, file) {
   const filename = `${name}.${file.ext}`;
-  await writeFile(path.join(shopDir, filename), file.buffer);
-  return `generated/${path.basename(shopDir)}/${filename}`;
+  const full = path.join(shopDir, filename);
+  await writeFile(full, file.buffer);
+  const web = await toWeb(full);
+  const rel = (f) => `generated/${path.basename(shopDir)}/${path.basename(f)}`;
+  return { src: rel(web), full: rel(full) };
 }
 
 for (const shop of shops) {
@@ -85,7 +90,7 @@ for (const shop of shops) {
   steps.push({
     label: 'First design',
     instruction: shop.base.prompt,
-    src: await save(shopDir, '00-base', current),
+    ...(await save(shopDir, '00-base', current)),
     seed: base.seed,
     resolution: base.resolution
   });
@@ -98,7 +103,7 @@ for (const shop of shops) {
     steps.push({
       label: edit.label,
       instruction: edit.instruction,
-      src: await save(shopDir, `${String(i + 1).padStart(2, '0')}-edit`, current),
+      ...(await save(shopDir, `${String(i + 1).padStart(2, '0')}-edit`, current)),
       resolution: result.resolution
     });
     console.log(`  ✓ edit ${i + 1}: ${edit.label}`);
@@ -119,7 +124,7 @@ for (const shop of shops) {
         id: format.id,
         label: format.label,
         size: format.size,
-        src: await save(shopDir, `format-${format.id}`, file)
+        ...(await save(shopDir, `format-${format.id}`, file))
       });
       console.log(`  ✓ format ${format.label} ${format.size}`);
     }
@@ -130,7 +135,10 @@ for (const shop of shops) {
     kind: shop.kind,
     piece: shop.piece,
     steps,
-    formats
+    formats,
+    // A shop only shows on the site once someone has checked its images.
+    // Re-runs keep the previous decision; new shops start hidden.
+    approved: manifest.shops[shop.id]?.approved ?? false
   };
   manifest.model = client.model;
   manifest.quality = quality;

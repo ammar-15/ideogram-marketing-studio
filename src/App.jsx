@@ -18,7 +18,8 @@ function useManifest() {
 
 export default function App() {
   const manifest = useManifest();
-  const hasImages = manifest && Object.keys(manifest.shops || {}).length > 0;
+  const approved = (id) => manifest?.shops?.[id]?.approved;
+  const hasImages = brief.shops.some((s) => approved(s.id));
 
   return (
     <>
@@ -71,14 +72,14 @@ export default function App() {
         {hasImages && (
           <section className="chains" aria-labelledby="chains-title">
             <div className="section-head">
-              <h2 id="chains-title">A month of changes, three shops</h2>
+              <h2 id="chains-title">A month of changes</h2>
               <p>
                 Each image is an edit of the one before it, made with a single sentence. The shops are made up;
                 the changes are the kind real ones make every week.
               </p>
             </div>
             {brief.shops.map((shop) =>
-              manifest.shops[shop.id] ? (
+              approved(shop.id) ? (
                 <EditChain key={shop.id} shop={shop} generated={manifest.shops[shop.id]} />
               ) : null
             )}
@@ -159,7 +160,7 @@ function EditChain({ shop, generated }) {
         {steps.map((step, i) => (
           <li key={i} className="chain-step">
             <figure>
-              <a href={`${BASE}${step.src}`} className="shot">
+              <a href={`${BASE}${step.full ?? step.src}`} className="shot">
                 <img src={`${BASE}${step.src}`} alt={`${shop.name}, ${step.label.toLowerCase()}`} loading="lazy" />
               </a>
               <figcaption>
@@ -177,7 +178,7 @@ function EditChain({ shop, generated }) {
           <p>Resized for social</p>
           <div className="format-row">
             {generated.formats.map((f) => (
-              <a key={f.id} href={`${BASE}${f.src}`} className={`format format-${f.id}`}>
+              <a key={f.id} href={`${BASE}${f.full ?? f.src}`} className={`format format-${f.id}`}>
                 <img src={`${BASE}${f.src}`} alt={`${shop.name}, ${f.label.toLowerCase()} version`} loading="lazy" />
                 <span>{f.label}</span>
               </a>
