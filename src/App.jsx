@@ -6,7 +6,7 @@ const BASE = import.meta.env.BASE_URL;
 const PLAN = [
   ['Designer × Shop', 'Pair designers with local shops. The designer makes the piece, the owner keeps it current with edits, and both post about it.'],
   ['“Final_v7” Reels', 'Real client revision requests, fixed on camera in one sentence each.'],
-  ['Sepia memes', 'A friendly mascot who jumps on design and AI trends within hours.'],
+  ['Leon memes', 'A friendly chameleon mascot who jumps on design and AI trends within hours.'],
   ['Monthly brief', 'Ideogram posts a brief, designers submit their work, and the best get featured and printed as merch.'],
   ['UGC template', 'One design plus three one-line edits. Easy for any creator to copy.'],
   ['Plugin how-tos', 'Short tutorials inside Figma and Illustrator, where designers already work.'],
@@ -27,7 +27,7 @@ function useManifest() {
 export default function App() {
   const manifest = useManifest();
   const poster = manifest?.shops?.['rise-and-rye'];
-  const sepia = manifest?.mascot?.approved ? manifest.mascot : null;
+  const mascot = manifest?.mascot?.approved ? manifest.mascot : null;
 
   return (
     <>
@@ -47,16 +47,16 @@ export default function App() {
       </header>
 
       <main>
-        {sepia && (
-          <section className="sepia" aria-labelledby="sepia-title">
+        {mascot && (
+          <section className="mascot" aria-labelledby="mascot-title">
             <div className="section-head">
-              <h2 id="sepia-title">Meet Sepia</h2>
-              <p>A cuttlefish who changes her look in a second and stays herself. Made with Ideogram.</p>
+              <h2 id="mascot-title">Meet {mascot.name}</h2>
+              <p>A chameleon who changes his look in a second and stays himself. Made with Ideogram.</p>
             </div>
-            <div className="sepia-grid">
-              {sepia.images.map((img) => (
-                <a key={img.id} href={`${BASE}${img.full ?? img.src}`} className="sepia-card">
-                  <img src={`${BASE}${img.src}`} alt={`Sepia, ${img.label.toLowerCase()}`} loading="lazy" />
+            <div className="mascot-grid">
+              {mascot.images.map((img) => (
+                <a key={img.id} href={`${BASE}${img.full ?? img.src}`} className="mascot-card">
+                  <img src={`${BASE}${img.src}`} alt={`${mascot.name}, ${img.label.toLowerCase()}`} loading="lazy" />
                 </a>
               ))}
             </div>

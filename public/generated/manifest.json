@@ -162,23 +162,5 @@
   },
   "model": "ideogram-4-5",
   "quality": "medium",
-  "generatedAt": "2026-12-09T12:57:53.120Z",
-  "mascot": {
-    "name": "Sepia",
-    "images": [
-      {
-        "id": "sheet",
-        "label": "Character sheet",
-        "src": "generated/sepia/00-sheet.web.webp",
-        "full": "generated/sepia/00-sheet.png"
-      },
-      {
-        "id": "spelling",
-        "label": "Spelling",
-        "src": "generated/sepia/spelling.web.webp",
-        "full": "generated/sepia/spelling.png"
-      }
-    ],
-    "approved": true
-  }
+  "generatedAt": "2026-12-09T12:57:53.120Z"
 }

@@ -182,14 +182,14 @@ main h2 {
   max-width: var(--measure);
 }
 
-/* Sepia */
-.sepia-grid {
+/* Mascot */
+.mascot-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 380px));
   gap: 1rem;
 }
 
-.sepia-card {
+.mascot-card {
   display: block;
   aspect-ratio: 1;
   border-radius: 10px;
@@ -198,7 +198,7 @@ main h2 {
   border: 1px solid var(--line);
 }
 
-.sepia-card img {
+.mascot-card img {
   width: 100%;
   height: 100%;
   object-fit: cover;

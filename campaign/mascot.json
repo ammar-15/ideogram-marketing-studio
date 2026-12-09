@@ -1,26 +1,30 @@
 {
-  "name": "Sepia",
-  "seed": 7781,
-  "character": "a small, round, soft lilac cuttlefish mascot named Sepia with big glossy black eyes, rosy pink cheeks, a gentle closed-mouth smile and eight short curly tentacles, one tentacle holding a calligraphy brush tipped with dark brown sepia ink",
+  "name": "Leon",
+  "slug": "leon",
+  "seed": 5120,
+  "character": "a small, friendly cartoon chameleon mascot named Leon, bright leaf green with a soft yellow belly, big round friendly eyes, rosy cheeks, a wide warm smile, a neatly curled tail, and a short yellow pencil held in one hand",
   "sheet": {
     "size": "2048x2048",
-    "prompt": "Character design sheet for a friendly cartoon mascot: CHARACTER. Three poses side by side on a plain warm off-white background: front view waving, side view, and a happy jump. Clean flat vector illustration, soft shading, thick rounded dark outlines, cheerful and simple. Small neat lettering centred at the bottom reads \"SEPIA\"."
+    "prompt": "Character design sheet for a friendly cartoon mascot: CHARACTER. Three poses side by side on a plain warm off-white background: front view waving, side view, and a happy jump. Clean flat vector illustration, soft shading, thick rounded dark outlines, cheerful and simple. Small neat lettering centred at the bottom reads \"LEON\"."
   },
   "memes": [
     {
       "id": "one-word",
       "label": "Revision round",
-      "prompt": "A square meme illustration in clean flat vector style. CHARACTER sits slumped at a cluttered drafting table covered in crumpled paper, looking exhausted. Bold white block capitals with a black outline at the top read \"CLIENT: CAN WE CHANGE ONE WORD?\" and at the bottom read \"ME, REDRAWING THE WHOLE POSTER\"."
+      "scene": "A square cartoon illustration in clean flat vector style with thick rounded outlines. CHARACTER sits slumped at a cluttered drafting table covered in crumpled paper, looking exhausted with droopy eyes. Plain light blue background with empty space across the top and bottom. No text anywhere.",
+      "caption": "Add a bold white block-capital caption with a thick black outline across the empty space at the top that reads \"CLIENT: CAN WE CHANGE ONE WORD?\", and another across the bottom that reads \"ME: REDRAWS THE WHOLE POSTER\". Change nothing else."
     },
     {
       "id": "spelling",
       "label": "Spelling",
-      "prompt": "A square meme illustration in clean flat vector style. On the left, a clunky grey robot holds a sign that reads \"GARND OPNEING\". On the right, CHARACTER proudly holds a neat sign that reads \"GRAND OPENING\". Bold white block capitals with a black outline at the top read \"OTHER AI vs SEPIA\"."
+      "scene": "A square cartoon illustration in clean flat vector style with thick rounded outlines. On the left, a clunky grey robot holds a sign that reads \"GARND OPNEING\". On the right, CHARACTER proudly holds a neat cream sign that reads \"GRAND OPENING\". Plain blue background with empty space across the top. No other text.",
+      "caption": "Add a bold white block-capital caption with a thick black outline across the empty space at the top that reads \"OTHER AI vs LEON\". Change nothing else."
     },
     {
       "id": "new-look",
       "label": "One edit later",
-      "prompt": "A square meme illustration in clean flat vector style. CHARACTER strikes a confident pose, its body pattern changed to bold yellow and black stripes like a cuttlefish changing colour, with the same face, eyes and smile. Bold white block capitals with a black outline at the top read \"ONE EDIT LATER\" and at the bottom read \"SAME ME, NEW LOOK\"."
+      "scene": "A square cartoon illustration in clean flat vector style with thick rounded outlines. CHARACTER strikes a confident pose, his skin changed to bright orange with pink polka dots, with the same face, eyes and smile. Plain teal background with empty space across the top and bottom. No text anywhere.",
+      "caption": "Add a bold white block-capital caption with a thick black outline across the empty space at the top that reads \"ONE EDIT LATER\", and another across the bottom that reads \"SAME ME, NEW LOOK\". Change nothing else."
     }
   ]
 }
