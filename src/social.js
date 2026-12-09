@@ -5,7 +5,7 @@ export const posts = [
     text:
       'Most small cafés change their menu every week. Most of them don’t have a designer.\n\n' +
       'So we took one menu board and asked Ideogram 4.5 for three changes: a new price, a new special, a French version. Each edit touched only what we asked for.\n\n' +
-      'Here's the board after each one.',
+      'Here’s the board after each one.',
     visual: '4-frame strip of the Little Kettle board, one frame per edit'
   },
   {
