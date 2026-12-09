@@ -5,5 +5,12 @@
     "source": "public/generated/leon/one-word.png",
     "out": "leon/one-word-v2",
     "instruction": "Change the bottom caption \"ME: REDRAWS THE WHOLE POSTER\" to \"ME: ONE SENTENCE IN IDEOGRAM\" in the same white block capitals with a black outline, at the same size and position. Change nothing else."
+  },
+  {
+    "id": "one-word-v3",
+    "label": "Revision round",
+    "source": "public/generated/leon/one-word-v2.png",
+    "out": "leon/one-word-v3",
+    "instruction": "Change the top caption \"CLIENT: CAN WE CHANGE ONE WORD?\" to \"BOSS: DO WE HAVE TO GENERATE THE WHOLE POSTER?\" in the same white block capitals with a black outline, at the same position, sized to fit across the top. Change nothing else."
   }
 ]
