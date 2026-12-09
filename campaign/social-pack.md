@@ -1,76 +1,48 @@
-# Open for Business: social pack
+# Change the copy, not the design: social pack
 
-These are proposed posts for Ideogram's own channels. They're written for shop owners, not for people who follow AI news. The visuals come from the studio pipeline (`public/generated/`).
+Proposed posts for Ideogram's own channels, written for designers.
 
-## The one idea
+## The idea
 
-AI made the first design easy. The hard part is the second, third and tenth change. Ideogram 4.5 changes what you ask for and leaves the rest alone.
+Clients always want one more change. Precise edit changes the line they asked about and leaves the rest of the design alone, so a designer can handle round seven of revisions without redrawing anything.
 
-Every post shows one design moving through real weekly changes. Before/after beats a description every time.
+## Recurring formats
 
-## Launch week
+| Format | What it is |
+| --- | --- |
+| "Final_v7" Reels | Real client revision requests, fixed on camera in one sentence each. |
+| Designer × Shop | A designer makes a real piece for a local shop, the owner keeps it current with edits, and both post about it. |
+| Leon memes | Leon the chameleon reacts to design and AI trends within hours. |
+| Monthly brief | Ideogram posts a brief, designers submit, and the best get featured and printed as merch. |
+| Plugin how-tos | Short tutorials inside Figma and Illustrator. |
 
-| Day | Channel | Post | Visual |
-| --- | --- | --- | --- |
-| Mon | X, LinkedIn | Launch post (below) | Little Kettle 4-frame edit strip |
-| Tue | Instagram, TikTok | Reel: the board changing in place | Little Kettle edits, 2s each |
-| Wed | X | Thread: "One poster, three edits" | Rise & Rye chain |
-| Thu | LinkedIn | Carousel: three shops, before and after | First design vs final edit, per shop |
-| Fri | Instagram, X, Discord | Community call: "What would you change on your shop's sign?" | Sharp Corner chain |
-| Sat | Discord | Share the best community edit chains from the week | Community submissions |
+## Launch posts
 
-## Posts
+### X
 
-### X: launch
-
-> Most small cafés change their menu every week. Most of them don't have a designer.
+> Round 7 of client revisions: "can we just change the date?"
 >
-> So we took one menu board and asked Ideogram 4.5 for three changes: a new price, a new special, a French version. Each edit touched only what we asked for.
->
-> Here's the board after each one.
-
-### X: Rise & Rye thread
-
-> 1/ A bakery poster goes through a normal month. Here's what it looks like when every change is one sentence.
->
-> 2/ "Change 'Saturday only' to 'Saturday & Sunday'. Change nothing else."
->
-> 3/ "Add a small round red sticker that reads 'Sold out by noon last week'."
->
-> 4/ "Change the headline to 'HOLIDAY SOURDOUGH' in the same lettering."
->
-> 5/ Same paper texture, same layout, same loaf. That's the whole point of 4.5.
+> One sentence in Ideogram. The date changes. Nothing else moves.
 
 ### LinkedIn
 
-> If you run a café, a bakery or a barbershop, you're also the designer. Prices go up, specials rotate, hours change, and every change means opening the file again or starting over.
+> Every designer knows the small-change tax: the date, the price, one word in the headline. Each one means reopening the file or regenerating the whole image and losing what was already right.
 >
-> AI image tools made the first design easy. The second, third and tenth changes were the hard part, because each new generation could break the lettering, layout or colours you already liked.
->
-> Ideogram 4.5 is built for that second change. Ask it to change one price and it changes one price. We put three fictional Toronto shops through a season of edits to show what that looks like.
+> Ideogram's precise edit changes the line you name and leaves the rest of the design alone. Here's one poster through three rounds of client changes.
 
 ### Instagram
 
-> One board, three edits:
+> Client: "Tiny change."
+> Us: one sentence, zero redraws.
 >
-> 1. Oat latte goes up 50¢
-> 2. Pumpkin spice is out, maple cardamom is in
-> 3. The whole board in French
->
-> Made with Ideogram 4.5, which only changes what you ask. Tell us what you'd change on your shop's sign 👇
+> Swipe for three rounds of edits on the same poster 👉
 
-### Discord: community prompt
+## Community challenge
 
-> This week's challenge: **one design, three edits.** Make a sign, menu or poster for a real or made-up shop, then post the chain: the first image plus three edits, each one a single change. Best chains get featured on our socials on Saturday.
-
-## Creator and ambassador angle
-
-- Invite 5–10 local shop owners or designers to run their own signage through a month of edits and post the chain.
-- Each ambassador gets a short brief: one design, one change a week, post the before/after with the edit sentence as the caption.
-- The edit sentence is the hook. "Change nothing else." is short enough to turn into a recurring format.
+Each month: make a poster, sign or menu for any shop, real or made up, then post it with three one-line edits. The best get reshared and turned into merch.
 
 ## What to measure
 
-- Saves and shares on before/after posts versus single-image posts.
-- Click-through to the 4.5 page from small-business posts versus general launch posts.
-- Number of community edit chains submitted in Discord during challenge week.
+- Saves and shares on before-and-after posts.
+- Submissions to the monthly brief.
+- Clicks to the precise edit page from designer-facing posts.
