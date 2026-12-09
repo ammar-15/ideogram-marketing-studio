@@ -2,12 +2,12 @@
   "shops": {
     "little-kettle": {
       "name": "Little Kettle Coffee",
-      "kind": "Specialty caf\u00e9",
+      "kind": "Specialty café",
       "piece": "Wall menu board",
       "steps": [
         {
           "label": "First design",
-          "instruction": "A flat, front-on photo of a hand-painted wooden caf\u00e9 menu board hanging on a white tiled wall. Deep bottle-green background, cream and mustard-yellow sign-painter lettering, thin cream border. Title at the top reads \"LITTLE KETTLE COFFEE\". Below, two columns. Left column heading \"ESPRESSO\" with lines \"Espresso $3.25\", \"Cortado $4.50\", \"Oat Latte $5.25\", \"Flat White $4.75\". Right column heading \"THIS WEEK\" with lines \"Pumpkin Spice Latte $6.00\", \"London Fog $5.50\", \"Banana Bread $4.00\". Small line at the bottom: \"Oat milk always free\". Clean, even lettering, every price aligned, soft morning light.",
+          "instruction": "A flat, front-on photo of a hand-painted wooden café menu board hanging on a white tiled wall. Deep bottle-green background, cream and mustard-yellow sign-painter lettering, thin cream border. Title at the top reads \"LITTLE KETTLE COFFEE\". Below, two columns. Left column heading \"ESPRESSO\" with lines \"Espresso $3.25\", \"Cortado $4.50\", \"Oat Latte $5.25\", \"Flat White $4.75\". Right column heading \"THIS WEEK\" with lines \"Pumpkin Spice Latte $6.00\", \"London Fog $5.50\", \"Banana Bread $4.00\". Small line at the bottom: \"Oat milk always free\". Clean, even lettering, every price aligned, soft morning light.",
           "src": "generated/little-kettle/00-base.web.webp",
           "seed": 41207,
           "resolution": "2048x2048",
@@ -113,7 +113,7 @@
       "steps": [
         {
           "label": "First design",
-          "instruction": "A gold-leaf price list painted on the inside of a barbershop window, photographed straight on from inside the shop, street softly blurred behind the glass. Classic gilded serif and script lettering with thin black outlines. Heading \"SHARP CORNER BARBERS\". Price lines: \"Classic cut $35\", \"Skin fade $40\", \"Kids cut $25\", \"Hot towel shave $30\". Hours at the bottom: \"Tue\u2013Sat 9\u20137\" and \"Sun closed\". Symmetrical layout, crisp lettering.",
+          "instruction": "A gold-leaf price list painted on the inside of a barbershop window, photographed straight on from inside the shop, street softly blurred behind the glass. Classic gilded serif and script lettering with thin black outlines. Heading \"SHARP CORNER BARBERS\". Price lines: \"Classic cut $35\", \"Skin fade $40\", \"Kids cut $25\", \"Hot towel shave $30\". Hours at the bottom: \"Tue–Sat 9–7\" and \"Sun closed\". Symmetrical layout, crisp lettering.",
           "src": "generated/sharp-corner/00-base.web.webp",
           "seed": 52961,
           "resolution": "2048x2048",
@@ -128,7 +128,7 @@
         },
         {
           "label": "New hours",
-          "instruction": "Change \"Sun closed\" to \"Sun 11\u20134\". Change nothing else.",
+          "instruction": "Change \"Sun closed\" to \"Sun 11–4\". Change nothing else.",
           "src": "generated/sharp-corner/02-edit.web.webp",
           "resolution": "2048x2048",
           "full": "generated/sharp-corner/02-edit.png"
@@ -162,5 +162,35 @@
   },
   "model": "ideogram-4-5",
   "quality": "medium",
-  "generatedAt": "2026-12-09T12:57:53.120Z"
+  "generatedAt": "2026-12-09T12:57:53.120Z",
+  "mascot": {
+    "name": "Sepia",
+    "images": [
+      {
+        "id": "sheet",
+        "label": "Character sheet",
+        "src": "generated/sepia/00-sheet.web.webp",
+        "full": "generated/sepia/00-sheet.png"
+      },
+      {
+        "id": "one-word",
+        "label": "Revision round",
+        "src": "generated/sepia/one-word.web.webp",
+        "full": "generated/sepia/one-word.png"
+      },
+      {
+        "id": "spelling",
+        "label": "Spelling",
+        "src": "generated/sepia/spelling.web.webp",
+        "full": "generated/sepia/spelling.png"
+      },
+      {
+        "id": "new-look",
+        "label": "One edit later",
+        "src": "generated/sepia/new-look.web.webp",
+        "full": "generated/sepia/new-look.png"
+      }
+    ],
+    "approved": false
+  }
 }
