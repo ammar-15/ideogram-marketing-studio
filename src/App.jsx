@@ -7,7 +7,7 @@ const PLAN = [
   ['Creator collabs', 'We team up with Ideogram’s top community creators, one well-known design creator, and regular designers, and show how Ideogram fits into work they already do.'],
   ['“Final_v7” videos', 'Short videos where I take a real change a client asked for and make it in Ideogram with one sentence.'],
   ['Leon memes', 'Funny posts starring Leon, a friendly chameleon, about whatever designers are talking about that week.'],
-  ['Monthly challenge', 'Every month Ideogram sets a design challenge. Designers send in their work, and the best pieces get shared and turned into merch.'],
+  ['Monthly challenge', 'Every month Ideogram sets a design challenge. Designers send in their work, and the best pieces get shared on Ideogram’s channels and win Ideogram credits.'],
   ['Posts anyone can copy', 'A simple format any creator can repeat: one design, then three quick changes made in Ideogram.'],
   ['Figma and Illustrator tips', 'Short videos showing how to use Ideogram inside the tools designers already use.'],
   ['Launch-day kits', 'Slides, examples and posts ready the same day a new model comes out.'],
