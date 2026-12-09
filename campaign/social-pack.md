@@ -10,8 +10,8 @@ Clients always want one more change. Precise edit changes the line they asked ab
 
 | Format | What it is |
 | --- | --- |
-| "Final_v7" Reels | Real client revision requests, fixed on camera in one sentence each. |
-| Designer × Shop | A designer makes a real piece for a local shop, the owner keeps it current with edits, and both post about it. |
+| "Final_v7" Reels | Designers send in real client revision requests, fixed on camera in one sentence each. |
+| Designer spotlights | Working designers show how they handle real client changes with Ideogram, posted on their channels and Ideogram's. |
 | Leon memes | Leon the chameleon reacts to design and AI trends within hours. |
 | Monthly brief | Ideogram posts a brief, designers submit, and the best get featured and printed as merch. |
 | Plugin how-tos | Short tutorials inside Figma and Illustrator. |

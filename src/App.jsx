@@ -4,8 +4,8 @@ import PosterDemo from './PosterDemo.jsx';
 const BASE = import.meta.env.BASE_URL;
 
 const PLAN = [
-  ['Designer × Shop', 'Pair designers with local shops. The designer makes the piece, the owner keeps it current with edits, and both post about it.'],
-  ['“Final_v7” Reels', 'Real client revision requests, fixed on camera in one sentence each.'],
+  ['Designer spotlights', 'Working designers show how they handle real client changes with Ideogram, posted on their channels and Ideogram’s.'],
+  ['“Final_v7” Reels', 'Designers send in real client revision requests, and I fix them on camera in one sentence each.'],
   ['Leon memes', 'A friendly chameleon mascot who jumps on design and AI trends within hours.'],
   ['Monthly brief', 'Ideogram posts a brief, designers submit their work, and the best get featured and printed as merch.'],
   ['UGC template', 'One design plus three one-line edits. Easy for any creator to copy.'],
