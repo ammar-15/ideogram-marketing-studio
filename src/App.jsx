@@ -4,13 +4,14 @@ import PosterDemo from './PosterDemo.jsx';
 const BASE = import.meta.env.BASE_URL;
 
 const PLAN = [
-  ['Creator collabs', 'Elite Creators from Ideogram’s community, one big-reach design creator, and everyday designers and print-on-demand sellers each take a real client change through Ideogram.'],
-  ['“Final_v7” Reels', 'Designers send in real client revision requests, and I fix them on camera in one sentence each.'],
-  ['Leon memes', 'A friendly chameleon mascot who jumps on design and AI trends within hours.'],
-  ['Monthly brief', 'Ideogram posts a brief, designers submit their work, and the best get featured and printed as merch.'],
-  ['UGC template', 'One design plus three one-line edits. Easy for any creator to copy.'],
-  ['Plugin how-tos', 'Short tutorials inside Figma and Illustrator, where designers already work.'],
-  ['Product feedback', 'Notes from real projects on where edits hold up and where they slip.']
+  ['Creator collabs', 'We team up with Ideogram’s top community creators, one well-known design creator, and regular designers, and show how Ideogram fits into work they already do.'],
+  ['“Final_v7” videos', 'Short videos where I take a real change a client asked for and make it in Ideogram with one sentence.'],
+  ['Leon memes', 'Funny posts starring Leon, a friendly chameleon, about whatever designers are talking about that week.'],
+  ['Monthly challenge', 'Every month Ideogram sets a design challenge. Designers send in their work, and the best pieces get shared and turned into merch.'],
+  ['Posts anyone can copy', 'A simple format any creator can repeat: one design, then three quick changes made in Ideogram.'],
+  ['Figma and Illustrator tips', 'Short videos showing how to use Ideogram inside the tools designers already use.'],
+  ['Launch-day kits', 'Slides, examples and posts ready the same day a new model comes out.'],
+  ['Product feedback', 'Notes from real projects on where editing works well and where it slips.']
 ];
 
 function useManifest() {
