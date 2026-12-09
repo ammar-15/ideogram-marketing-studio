@@ -185,7 +185,7 @@ main h2 {
 /* Sepia */
 .sepia-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(240px, 380px));
   gap: 1rem;
 }
 
@@ -288,9 +288,6 @@ footer p {
 @media (max-width: 900px) {
   .hero {
     grid-template-columns: 1fr;
-  }
-  .sepia-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .plan dl {
     grid-template-columns: 1fr;
