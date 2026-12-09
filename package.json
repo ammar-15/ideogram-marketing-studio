@@ -1,0 +1,22 @@
+{
+  "name": "ideogram-marketing-studio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Open for Business: an independent campaign concept and AI asset pipeline built on the Ideogram API.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "studio": "node studio/run.mjs",
+    "studio:quote": "node studio/run.mjs --dry-run"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "vite": "^7.0.0"
+  }
+}

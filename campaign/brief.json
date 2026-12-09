@@ -1,0 +1,81 @@
+{
+  "campaign": {
+    "name": "Open for Business",
+    "line": "Change the price, not the design.",
+    "insight": "Independent shops change their menus, prices and specials every week, and most of them have no designer. Every redesign costs time, and every AI re-generation risks breaking the parts that were already right.",
+    "promise": "Ideogram 4.5 edits only what you ask for, so one good design can last a whole season of changes.",
+    "audience": "Owners of independent cafés, bakeries and barbershops who make their own signage in Canva, in Word, or by hand.",
+    "model": "ideogram-4-5"
+  },
+  "brand": {
+    "palette": ["#173B2F", "#F2C230", "#EEF0EC", "#C8341F"],
+    "voice": "Plain, warm, practical. Talk like a shop owner, not a tech company.",
+    "rules": [
+      "Every word that must appear in an image goes in double quotes in the prompt.",
+      "Edits name exactly one change and end with 'Change nothing else.'",
+      "No real business names, logos or people."
+    ]
+  },
+  "shops": [
+    {
+      "id": "little-kettle",
+      "name": "Little Kettle Coffee",
+      "kind": "Specialty café",
+      "piece": "Wall menu board",
+      "seed": 41207,
+      "base": {
+        "size": "2048x2048",
+        "prompt": "A flat, front-on photo of a hand-painted wooden café menu board hanging on a white tiled wall. Deep bottle-green background, cream and mustard-yellow sign-painter lettering, thin cream border. Title at the top reads \"LITTLE KETTLE COFFEE\". Below, two columns. Left column heading \"ESPRESSO\" with lines \"Espresso $3.25\", \"Cortado $4.50\", \"Oat Latte $5.25\", \"Flat White $4.75\". Right column heading \"THIS WEEK\" with lines \"Pumpkin Spice Latte $6.00\", \"London Fog $5.50\", \"Banana Bread $4.00\". Small line at the bottom: \"Oat milk always free\". Clean, even lettering, every price aligned, soft morning light."
+      },
+      "edits": [
+        { "label": "Price change", "instruction": "Change the price of \"Oat Latte\" from \"$5.25\" to \"$5.75\". Change nothing else." },
+        { "label": "New seasonal special", "instruction": "Replace the words \"Pumpkin Spice Latte\" with \"Maple Cardamom Latte\". Keep the price \"$6.00\" and the same lettering style. Change nothing else." },
+        { "label": "French board", "instruction": "Translate every heading and item name on the board into Canadian French, keeping the same lettering style, positions and every price exactly as it is. Change nothing else." }
+      ],
+      "formats": [
+        { "id": "story", "label": "Instagram story", "size": "1152x2048" },
+        { "id": "square", "label": "Feed post", "size": "2048x2048" }
+      ]
+    },
+    {
+      "id": "rise-and-rye",
+      "name": "Rise & Rye Bakery",
+      "kind": "Neighbourhood bakery",
+      "piece": "Window poster",
+      "seed": 88314,
+      "base": {
+        "size": "1440x2880",
+        "prompt": "A risograph-style poster taped inside a bakery window, two-colour print in warm red and dark green on off-white paper, slight paper texture. Large headline \"SOURDOUGH SATURDAY\". A bold illustration of a scored round sourdough loaf in the middle. Under it: \"Country loaf $9\", \"Seeded rye $10\", \"Cardamom buns 2 for $8\". At the bottom: \"Saturday only, 8am until sold out\" and \"RISE & RYE BAKERY\". Generous margins, confident editorial layout."
+      },
+      "edits": [
+        { "label": "New dates", "instruction": "Change \"Saturday only\" to \"Saturday & Sunday\". Change nothing else." },
+        { "label": "Sold-out sticker", "instruction": "Add a small round red sticker in the top right corner that reads \"Sold out by noon last week\" in white lettering. Change nothing else." },
+        { "label": "Holiday headline", "instruction": "Change the headline \"SOURDOUGH SATURDAY\" to \"HOLIDAY SOURDOUGH\" in the same lettering, size and colour. Change nothing else." }
+      ],
+      "formats": [
+        { "id": "square", "label": "Feed post", "size": "2048x2048" },
+        { "id": "story", "label": "Instagram story", "size": "1152x2048" }
+      ]
+    },
+    {
+      "id": "sharp-corner",
+      "name": "Sharp Corner Barbers",
+      "kind": "Barbershop",
+      "piece": "Price list sign",
+      "seed": 52961,
+      "base": {
+        "size": "2048x2048",
+        "prompt": "A gold-leaf price list painted on the inside of a barbershop window, photographed straight on from inside the shop, street softly blurred behind the glass. Classic gilded serif and script lettering with thin black outlines. Heading \"SHARP CORNER BARBERS\". Price lines: \"Classic cut $35\", \"Skin fade $40\", \"Kids cut $25\", \"Hot towel shave $30\". Hours at the bottom: \"Tue–Sat 9–7\" and \"Sun closed\". Symmetrical layout, crisp lettering."
+      },
+      "edits": [
+        { "label": "New service", "instruction": "Add one new price line \"Beard trim $18\" directly under \"Skin fade $40\", in the same gold lettering, keeping the list evenly spaced. Change nothing else." },
+        { "label": "New hours", "instruction": "Change \"Sun closed\" to \"Sun 11–4\". Change nothing else." },
+        { "label": "Price increase", "instruction": "Change \"Classic cut $35\" to \"Classic cut $38\". Change nothing else." }
+      ],
+      "formats": [
+        { "id": "square", "label": "Feed post", "size": "2048x2048" },
+        { "id": "story", "label": "Instagram story", "size": "1152x2048" }
+      ]
+    }
+  ]
+}

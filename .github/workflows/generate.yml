@@ -1,0 +1,59 @@
+name: Generate campaign assets
+
+# Runs the studio pipeline on GitHub with the IDEOGRAM_API_KEY repository secret,
+# commits the images and manifest, then the deploy workflow publishes the site.
+
+on:
+  workflow_dispatch:
+    inputs:
+      shop:
+        description: 'Shop id to generate (leave empty for all shops)'
+        required: false
+        default: ''
+      quality:
+        description: 'Ideogram quality'
+        type: choice
+        options: [medium, low, high]
+        default: medium
+      dry_run:
+        description: 'Only price the job, generate nothing'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: generate
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Run studio pipeline
+        env:
+          IDEOGRAM_API_KEY: ${{ secrets.IDEOGRAM_API_KEY }}
+          SHOP: ${{ inputs.shop }}
+          QUALITY: ${{ inputs.quality }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          ARGS=(--quality "$QUALITY")
+          if [ -n "$SHOP" ]; then ARGS+=(--only "$SHOP"); fi
+          if [ "$DRY_RUN" = "true" ]; then ARGS+=(--dry-run); fi
+          node studio/run.mjs "${ARGS[@]}"
+
+      - name: Commit generated assets
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/generated
+          git diff --cached --quiet && echo "Nothing new to commit" && exit 0
+          git commit -m "Generate campaign assets"
+          git push

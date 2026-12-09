@@ -1,0 +1,600 @@
+/* Open for Business: shopfront signage palette.
+   Green is the painted shopfront, yellow the awning and sign lettering,
+   chalk the wall, red the price tag. Green doubles as the text colour. */
+:root {
+  --green: #173b2f;
+  --green-soft: #2a5244;
+  --yellow: #f2c230;
+  --chalk: #eef0ec;
+  --red: #c8341f;
+  --white: #ffffff;
+  --line: #c9d1cb;
+
+  --display: 'Big Shoulders Display', 'Arial Narrow', sans-serif;
+  --body: 'Atkinson Hyperlegible', system-ui, sans-serif;
+
+  --measure: 64ch;
+  --gutter: clamp(1.25rem, 4vw, 3.5rem);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--chalk);
+  color: var(--green);
+  font-family: var(--body);
+  font-size: 1.0625rem;
+  line-height: 1.55;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  text-decoration-color: var(--red);
+}
+
+:focus-visible {
+  outline: 3px solid var(--red);
+  outline-offset: 3px;
+}
+
+code {
+  font-family: ui-monospace, 'SF Mono', Menlo, monospace;
+  font-size: 0.9em;
+  background: var(--white);
+  padding: 0.05em 0.35em;
+  border-radius: 4px;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--display);
+  font-weight: 800;
+  line-height: 0.95;
+  margin: 0;
+}
+
+/* Concept note */
+.concept-note {
+  margin: 0;
+  padding: 0.6rem var(--gutter);
+  background: var(--green);
+  color: var(--chalk);
+  font-size: 0.875rem;
+}
+
+/* Hero */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: center;
+  padding: clamp(2.5rem, 7vw, 6rem) var(--gutter) clamp(3rem, 7vw, 6rem);
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+.campaign-name {
+  margin: 0 0 1rem;
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 1.5rem;
+  display: inline-block;
+  background: var(--yellow);
+  padding: 0.1em 0.45em 0.05em;
+  transform: rotate(-2deg);
+}
+
+.hero h1 {
+  font-size: clamp(3.4rem, 8.5vw, 7.5rem);
+  font-weight: 900;
+  letter-spacing: -0.01em;
+  max-width: 9ch;
+}
+
+.lede {
+  margin: 1.75rem 0 0;
+  max-width: 46ch;
+  font-size: 1.1875rem;
+}
+
+.try-it {
+  margin: 1.25rem 0 0;
+  max-width: 46ch;
+  color: var(--green-soft);
+}
+
+/* The live board */
+.board {
+  background: var(--green);
+  color: var(--chalk);
+  border: 10px solid #5b3a24;
+  outline: 2px solid #e7dcc3;
+  outline-offset: -18px;
+  border-radius: 6px;
+  padding: clamp(1.75rem, 4vw, 2.75rem) clamp(1.5rem, 4vw, 2.75rem);
+  box-shadow: 0 18px 40px -18px rgba(23, 59, 47, 0.55);
+  font-family: var(--display);
+}
+
+.board-title {
+  margin: 0 0 1.5rem;
+  text-align: center;
+  color: var(--yellow);
+  font-weight: 900;
+  font-size: clamp(1.75rem, 3.6vw, 2.75rem);
+  letter-spacing: 0.03em;
+  line-height: 1;
+}
+
+.board-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.75rem;
+}
+
+.board-heading {
+  margin: 0 0 0.6rem;
+  color: var(--yellow);
+  font-weight: 800;
+  font-size: 1.25rem;
+  letter-spacing: 0.08em;
+  border-bottom: 2px solid rgba(238, 240, 236, 0.35);
+  padding-bottom: 0.3rem;
+}
+
+.board ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.board li {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-weight: 600;
+  font-size: clamp(1.05rem, 1.9vw, 1.3rem);
+  line-height: 1.15;
+  padding: 0.3rem 0;
+}
+
+.board-price {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.board-note {
+  margin: 1.5rem 0 0;
+  text-align: center;
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: rgba(238, 240, 236, 0.8);
+}
+
+.just-changed {
+  border-radius: 3px;
+  box-shadow: 0 0 0 3px var(--yellow);
+  animation: changed 1.6s ease-out forwards;
+}
+
+@keyframes changed {
+  0% {
+    background: var(--yellow);
+    color: var(--green);
+  }
+  60% {
+    background: rgba(242, 194, 48, 0.35);
+  }
+  100% {
+    background: transparent;
+    box-shadow: 0 0 0 2px rgba(242, 194, 48, 0.7);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .just-changed {
+    animation: none;
+    box-shadow: 0 0 0 2px var(--yellow);
+  }
+}
+
+.board-controls {
+  margin-top: 1.25rem;
+}
+
+.edit-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.edit-buttons button {
+  background: var(--yellow);
+  color: var(--green);
+  border: 2px solid var(--green);
+  border-radius: 999px;
+  padding: 0.5rem 1rem;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.edit-buttons button:hover:not(:disabled) {
+  background: var(--green);
+  color: var(--yellow);
+}
+
+.edit-buttons button:disabled {
+  background: transparent;
+  border-color: var(--line);
+  color: var(--green-soft);
+  cursor: default;
+  text-decoration: line-through;
+}
+
+.board-status {
+  margin: 0.9rem 0 0;
+  font-weight: 700;
+  min-height: 1.55em;
+}
+
+.reset {
+  margin-top: 0.25rem;
+  background: none;
+  border: 0;
+  padding: 0;
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Sections */
+main section {
+  padding: clamp(3rem, 7vw, 5.5rem) var(--gutter);
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+.section-head {
+  max-width: var(--measure);
+  margin-bottom: 2.5rem;
+}
+
+.section-head h2,
+.about h2 {
+  font-size: clamp(2.5rem, 5.5vw, 4.25rem);
+}
+
+.section-head p {
+  margin: 1rem 0 0;
+}
+
+/* Edit chains */
+.chains {
+  border-top: 2px solid var(--green);
+}
+
+.chain + .chain {
+  margin-top: 3.5rem;
+}
+
+.chain-head {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.chain-head h3 {
+  font-size: 2rem;
+}
+
+.chain-head p {
+  margin: 0;
+  color: var(--green-soft);
+}
+
+.chain-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.25rem;
+  counter-reset: step;
+}
+
+.chain-step figure {
+  margin: 0;
+}
+
+.shot {
+  display: block;
+  aspect-ratio: 1;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.is-portrait .shot {
+  aspect-ratio: 1 / 2;
+  max-height: 520px;
+  width: 100%;
+}
+
+.shot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.shot-empty {
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  text-align: center;
+  background: repeating-linear-gradient(-45deg, var(--white) 0 14px, #f6f7f4 14px 28px);
+  color: var(--green-soft);
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 1.35rem;
+}
+
+figcaption {
+  margin-top: 0.7rem;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
+.step-label {
+  display: block;
+  font-weight: 700;
+  counter-increment: step;
+}
+
+.step-label::before {
+  content: counter(step) '. ';
+  color: var(--red);
+}
+
+.step-instruction {
+  display: block;
+  color: var(--green-soft);
+}
+
+.empty-note {
+  margin: 2.5rem 0 0;
+  max-width: var(--measure);
+  padding: 1rem 1.25rem;
+  background: var(--white);
+  border-left: 4px solid var(--yellow);
+}
+
+.formats {
+  margin-top: 1.25rem;
+}
+
+.formats > p {
+  margin: 0 0 0.5rem;
+  font-weight: 700;
+}
+
+.format-row {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-end;
+}
+
+.format {
+  text-decoration: none;
+  font-size: 0.875rem;
+}
+
+.format img {
+  border-radius: 6px;
+  border: 1px solid var(--line);
+  height: 220px;
+  width: auto;
+  margin-bottom: 0.35rem;
+}
+
+/* Studio steps: a real sequence, so it is numbered */
+.studio {
+  border-top: 2px solid var(--green);
+}
+
+.steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem 2.5rem;
+  counter-reset: studio;
+}
+
+.steps li {
+  counter-increment: studio;
+  position: relative;
+  padding-top: 3.25rem;
+}
+
+.steps li::before {
+  content: counter(studio);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 2.4rem;
+  height: 2.4rem;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--green);
+  color: var(--yellow);
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: 1.35rem;
+}
+
+.steps h3 {
+  font-size: 1.6rem;
+}
+
+.steps p {
+  margin: 0.5rem 0 0;
+  max-width: 40ch;
+}
+
+/* Social */
+.social {
+  border-top: 2px solid var(--green);
+}
+
+.posts {
+  display: grid;
+  grid-template-columns: 0.9fr 1.2fr 0.9fr;
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.post {
+  background: var(--white);
+  border-radius: 10px;
+  padding: 1.25rem 1.4rem 1.4rem;
+  border: 1px solid var(--line);
+}
+
+.post h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.6rem;
+}
+
+.post p {
+  margin: 0 0 0.75rem;
+  font-size: 0.975rem;
+  white-space: pre-line;
+}
+
+.post .post-visual {
+  margin: 1rem 0 0;
+  padding-top: 0.75rem;
+  border-top: 1px dashed var(--line);
+  color: var(--green-soft);
+  font-size: 0.875rem;
+}
+
+/* About */
+main section.about {
+  background: var(--green);
+  color: var(--chalk);
+  border-radius: 14px;
+  margin: 0 auto clamp(2rem, 5vw, 4rem);
+  max-width: calc(1320px - 2 * var(--gutter));
+  width: calc(100% - 2 * var(--gutter));
+}
+
+.about h2 {
+  color: var(--yellow);
+  margin-bottom: 1.25rem;
+}
+
+.about p {
+  max-width: var(--measure);
+  margin: 0 0 1rem;
+  font-size: 1.125rem;
+}
+
+.links {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.links a {
+  display: inline-block;
+  padding: 0.55rem 1.1rem;
+  border-radius: 999px;
+  background: var(--yellow);
+  color: var(--green);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.links a:hover {
+  background: var(--chalk);
+}
+
+footer {
+  padding: 0 var(--gutter) 2.5rem;
+  max-width: 1320px;
+  margin: 0 auto;
+  font-size: 0.875rem;
+  color: var(--green-soft);
+}
+
+footer p {
+  max-width: var(--measure);
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+  .chain-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .posts {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .board-cols {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .steps {
+    grid-template-columns: 1fr;
+  }
+  .chain-steps {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.9rem;
+  }
+  .format img {
+    height: 160px;
+  }
+}
