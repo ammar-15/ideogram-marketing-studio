@@ -16,9 +16,9 @@ Ideogram 4.5 is a precise-edit model: it changes what you ask for and leaves eve
 
 | Shop | Piece | Edits |
 | --- | --- | --- |
-| Little Kettle Coffee | Wall menu board | price change, new seasonal special, French version |
+| Little Kettle Coffee | Wall menu board | price change, new seasonal special, holiday bake |
 | Rise & Rye Bakery | Window poster | new dates, sold-out sticker, holiday headline |
-| Sharp Corner Barbers | Gold-leaf price list | new service, new hours, price increase |
+| Sharp Corner Barbers | Gold-leaf price list | back-to-school price, new hours, price increase |
 
 Every edit is one sentence that ends with "Change nothing else."
 
