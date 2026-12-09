@@ -173,12 +173,6 @@
         "full": "generated/leon/00-sheet.png"
       },
       {
-        "id": "one-word",
-        "label": "Revision round",
-        "src": "generated/leon/one-word.web.webp",
-        "full": "generated/leon/one-word.png"
-      },
-      {
         "id": "spelling",
         "label": "Spelling",
         "src": "generated/leon/spelling.web.webp",
