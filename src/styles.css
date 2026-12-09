@@ -185,7 +185,7 @@ main h2 {
 /* Mascot */
 .mascot-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 380px));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1rem;
 }
 
@@ -290,6 +290,12 @@ footer p {
     grid-template-columns: 1fr;
   }
   .plan dl {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .mascot-grid {
     grid-template-columns: 1fr;
   }
 }
