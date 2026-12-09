@@ -42,6 +42,7 @@ export default function App() {
             Clients always want one more change. Ideogram’s precise edit changes the line they asked about
             and leaves the rest of your design alone.
           </p>
+          <p className="audience">For social designers, brand designers and print-on-demand sellers.</p>
         </div>
         {poster?.approved && <PosterDemo poster={poster} base={BASE} />}
       </header>

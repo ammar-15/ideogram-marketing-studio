@@ -92,6 +92,12 @@ button {
   font-size: 1.25rem;
 }
 
+.audience {
+  margin: 1rem 0 0;
+  max-width: 38ch;
+  font-weight: 700;
+}
+
 /* Poster demo */
 .demo {
   margin: 0;
